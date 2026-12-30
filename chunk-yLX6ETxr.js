@@ -1,0 +1,1 @@
+import{Ot as b,V as Hr,g as ae}from"./main-ZCZ7JS6S.js";var s=class r{http=b(ae);get(t){return this.http.get(`/api/tickets/${t}`)}search(t){return this.http.get(`/api/search`,{params:{q:t}})}emailExists(t){return this.http.get(`/api/email-exists`,{params:{email:t}})}static ɵfac=function(n){return new(n||r)};static ɵprov=Hr({token:r,factory:r.ɵfac})};export{s as t};

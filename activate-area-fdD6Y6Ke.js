@@ -1,0 +1,1 @@
+import{Kn as yD,L as El,Rn as vl,dn as nb}from"./main-ZCZ7JS6S.js";var t=class n{static ɵfac=function(e){return new(e||n)};static ɵcmp=yD({type:n,selectors:[[`ng-component`]],decls:2,vars:0,template:function(e,r){e&1&&(vl(0,`h1`),nb(1,`Admin area (activate)`),El())},encapsulation:2})};var d=[{path:``,component:t}];export{t as Admin,d as default};

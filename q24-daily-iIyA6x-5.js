@@ -1,0 +1,1 @@
+import{Kn as yD,L as El,Rn as vl,dn as nb}from"./main-ZCZ7JS6S.js";var t=class n{static ɵfac=function(e){return new(e||n)};static ɵcmp=yD({type:n,selectors:[[`ng-component`]],decls:2,vars:0,template:function(e,m){e&1&&(vl(0,`h1`),nb(1,`Tickets of today`),El())},encapsulation:2})};export{t as default};

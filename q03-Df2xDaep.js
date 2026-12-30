@@ -1,0 +1,1 @@
+import{Bn as vt,Kn as yD,L as El,Rn as vl,Wn as wl,dn as nb,nt as PE}from"./main-ZCZ7JS6S.js";var n=class t{user=vt({name:`Ann`});static ɵfac=function(e){return new(e||t)};static ɵcmp=yD({type:t,selectors:[[`ng-component`]],decls:2,vars:1,template:function(e,p){e&1&&(vl(0,`h1`),nb(1),El()),e&2&&(PE(),wl(`Hello `,p.user().name))},encapsulation:2})};export{n as default};

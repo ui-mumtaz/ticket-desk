@@ -1,0 +1,1 @@
+import{E as El,Nn as nb,Tr as yD,pr as vl}from"./chunk-BhkU4Leo.js";var e=class n{static ɵfac=function(t){return new(t||n)};static ɵcmp=yD({type:n,selectors:[[`ng-component`]],decls:2,vars:0,template:function(t,c){t&1&&(vl(0,`h1`),nb(1,`Statistics`),El())},encapsulation:2})};export{e as default};

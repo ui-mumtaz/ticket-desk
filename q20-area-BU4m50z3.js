@@ -1,0 +1,1 @@
+import{E as El,Nn as nb,Tr as yD,pr as vl}from"./chunk-BhkU4Leo.js";var t=class a{static ɵfac=function(e){return new(e||a)};static ɵcmp=yD({type:a,selectors:[[`ng-component`]],decls:2,vars:0,template:function(e,m){e&1&&(vl(0,`h1`),nb(1,`A lazy area`),El())},encapsulation:2})};var f=[{path:``,component:t}];export{t as Area,f as default};

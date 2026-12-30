@@ -40,6 +40,7 @@ function answer(method, url, headers, text, ticketDelay = 1500) {
 // tools/build-demo.mjs puts api/answers.mjs in front of this file.
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (event) => event.waitUntil(self.clients.claim()));
+self.addEventListener('message', (event) => event.waitUntil(self.clients.claim()));
 
 self.addEventListener('fetch', (event) => {
   const { request } = event, url = new URL(request.url);

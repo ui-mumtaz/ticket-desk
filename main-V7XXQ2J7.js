@@ -1,1 +1,0 @@
-async function e(){try{await navigator.serviceWorker.register("worker.js"),navigator.serviceWorker.controller||await Promise.race([new Promise(r=>navigator.serviceWorker.addEventListener("controllerchange",r,{once:!0})),new Promise(r=>setTimeout(r,4e3))])}catch(r){console.warn("No service worker: the demo has no API in this browser.",r)}await import("./main-ZCZ7JS6S.js")}e();

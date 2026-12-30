@@ -1,0 +1,39 @@
+{
+  "name": "ticket-desk",
+  "version": "1.0.0",
+  "scripts": {
+    "ng": "ng",
+    "start": "ng build && node api/server.mjs",
+    "dev": "ng serve",
+    "api": "node api/server.mjs",
+    "build": "ng build",
+    "test": "ng test --watch=false",
+    "borders": "node check-borders.mjs",
+    "demo": "node tools/build-demo.mjs"
+  },
+  "private": true,
+  "packageManager": "npm@10.9.9",
+  "dependencies": {
+    "@angular/cdk": "22.3.5",
+    "@angular/common": "22.3.4",
+    "@angular/compiler": "22.3.4",
+    "@angular/core": "22.3.4",
+    "@angular/forms": "22.3.4",
+    "@angular/platform-browser": "22.3.4",
+    "@angular/platform-server": "22.3.4",
+    "@angular/router": "22.3.4",
+    "@angular/ssr": "22.3.2",
+    "@ngrx/signals": "22.0.1",
+    "rxjs": "7.8.2",
+    "tslib": "2.9.1"
+  },
+  "devDependencies": {
+    "@angular/build": "22.3.2",
+    "@angular/cli": "22.3.2",
+    "@angular/compiler-cli": "22.3.4",
+    "jsdom": "31.3.0",
+    "prettier": "3.10.3",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}
